@@ -7,6 +7,14 @@
   "scripts": {
     "start": "node server.js"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/luk-huang/anki-remote.git"
+  },
+  "bugs": {
+    "url": "https://github.com/luk-huang/anki-remote/issues"
+  },
+  "homepage": "https://github.com/luk-huang/anki-remote#readme",
   "engines": {
     "node": ">=18"
   },

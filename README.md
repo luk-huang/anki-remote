@@ -48,7 +48,7 @@ Expected response:
 ## Run Locally
 
 ```sh
-git clone <repo-url>
+git clone https://github.com/luk-huang/anki-remote.git
 cd anki-remote
 npm start
 ```
