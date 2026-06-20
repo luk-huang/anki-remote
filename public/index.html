@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#111111" />
+    <title>Anki Remote</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23111111'/%3E%3Cpath d='M18 36h28v8H18zM22 20h20v8H22z' fill='%23ffffff'/%3E%3C/svg%3E" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Anki Remote</p>
+          <h1 id="deckName">Connecting</h1>
+        </div>
+        <div class="status" id="statusPill">Checking</div>
+      </header>
+
+      <section class="auth-panel" id="authPanel" hidden>
+        <label for="pinInput">PIN</label>
+        <div class="pin-row">
+          <input id="pinInput" inputmode="numeric" autocomplete="one-time-code" placeholder="6 digits" />
+          <button id="savePinButton" type="button">Connect</button>
+        </div>
+      </section>
+
+      <section class="remote-panel">
+        <div class="card-frame">
+          <iframe id="cardFrame" title="Current Anki card" sandbox=""></iframe>
+        </div>
+
+        <div class="primary-actions">
+          <button class="command start" id="startButton" type="button">Start Deck</button>
+          <button class="command show" id="showButton" type="button">Show Answer</button>
+        </div>
+
+        <div class="answer-grid" aria-label="Answer card">
+          <button class="answer again" data-ease="1" type="button">Again</button>
+          <button class="answer hard" data-ease="2" type="button">Hard</button>
+          <button class="answer good" data-ease="3" type="button">Good</button>
+          <button class="answer easy" data-ease="4" type="button">Easy</button>
+        </div>
+
+        <div class="secondary-actions">
+          <button id="refreshButton" type="button">Refresh</button>
+          <button id="undoButton" type="button">Undo</button>
+          <button id="seedButton" type="button">Add Test Cards</button>
+        </div>
+      </section>
+
+      <section class="details">
+        <div>
+          <span>Card</span>
+          <strong id="cardId">None</strong>
+        </div>
+        <div>
+          <span>Review</span>
+          <strong id="reviewState">Unknown</strong>
+        </div>
+      </section>
+
+      <p class="message" id="message" role="status"></p>
+    </main>
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "name": "anki-remote",
+  "version": "1.0.0",
+  "description": "A phone-friendly web remote for controlling Anki Desktop through AnkiConnect.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "anki",
+    "ankiconnect",
+    "remote",
+    "pwa",
+    "flashcards"
+  ],
+  "license": "MIT"
+}

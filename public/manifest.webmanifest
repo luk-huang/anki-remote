@@ -1,0 +1,8 @@
+{
+  "name": "Anki Remote",
+  "short_name": "Anki Remote",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f4f2",
+  "theme_color": "#111111"
+}
